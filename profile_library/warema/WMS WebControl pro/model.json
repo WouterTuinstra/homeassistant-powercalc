@@ -1,0 +1,19 @@
+{
+  "name": "WMS WebControl pro",
+  "description": "Central controller for the WAREMA WMS wireless sun shading system, enabling control and automation of compatible blinds and awnings.",
+  "device_type": "generic_iot",
+  "calculation_strategy": "fixed",
+  "created_at": "2026-12-04T00:00:00Z",
+  "fixed_config": {
+      "power": 1.74
+    },
+  "measure_method": "manual",
+  "measure_device": "Shelly Plug M Gen3",
+  "measure_description": "Approximately 24-hour continuous measurement using a Shelly Plug M Gen3. The WAREMA WMS WebControl pro controller was powered on, with connected blinds stationary. 702 power readings were recorded, ranging from 1.6 W to 1.8 W. Time-weighted average consumption: approximately 1.74 W.",
+  "authors": [
+    {
+      "name": "Wouter Tuinstra",
+      "github": "WouterTuinstra"
+    }
+  ]
+}
